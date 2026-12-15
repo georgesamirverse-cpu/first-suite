@@ -1,6 +1,6 @@
 /* First Suite — تثبيت التطبيق على الشاشة الرئيسية + تحديث الخدمة */
 (function () {
-  var V = 'v8-2';
+  var V = 'v8-3';
   var DISMISS_KEY = 'fs.pwa.dismiss.v1';
   var DISMISS_DAYS = 30;
   var standalone = false;
@@ -78,10 +78,14 @@
     bar.setAttribute('dir', 'rtl');
     bar.setAttribute('role', 'dialog');
 
-    var text =
-      mode === 'ios'
+    var text;
+    if (mode === 'ios') {
+      text = isSafari()
         ? 'ثبّت التطبيق على شاشتك: اضغط زر المشاركة ⤴ تحت، وبعدين «إضافة إلى الشاشة الرئيسية».'
-        : 'ثبّت «فرست سويت» على شاشتك الرئيسية وافتحه زي أي تطبيق.';
+        : 'ثبّت التطبيق على شاشتك: افتح الصفحة في Safari الأول، وبعدين اضغط زر المشاركة ⤴ واختار «إضافة إلى الشاشة الرئيسية».';
+    } else {
+      text = 'ثبّت «فرست سويت» على شاشتك الرئيسية وافتحه زي أي تطبيق.';
+    }
 
     var label = el('div', 'flex:1;min-width:0;', text);
     bar.appendChild(label);
@@ -155,7 +159,7 @@
   });
 
   function maybeShowIOS() {
-    if (standalone || !isIOS() || !isSafari()) return;
+    if (standalone || !isIOS()) return;
     show('ios');
   }
 
