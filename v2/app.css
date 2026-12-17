@@ -48,3 +48,17 @@
 
 /* v8-7b: عدد إنزالات محتملة أبيض */
 .fs-chip-count-white{background:#1d4f8f;color:#fff;border-radius:999px;padding:0 8px;min-width:22px;text-align:center}
+
+/* v8-9: كارت أضيق + أزرار الكارت الخمسة في صف واحد */
+.collect-client{padding:10px 0}
+.collect-client-head{gap:4px 8px}
+.fs-place-row{margin:2px 0 0;gap:6px}
+.collect-client .collect-client-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 8px;margin-top:4px}
+.collect-client .collect-cell{grid-column:auto;align-items:center;text-align:center}
+.collect-client .collect-cell-wide{grid-column:auto}
+.collect-client .collect-cell-wide .collect-cell-v{white-space:normal}
+.collect-client .collect-cell-k{font-size:12px}
+.collect-client .collect-cell-v{font-size:15px}
+.collect-client-actions{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:5px;margin-top:7px}
+.collect-client-actions>*{min-width:0;display:flex}
+.collect-client-actions .file-button{width:100%;min-width:0;min-height:38px;padding:5px 1px;font-size:12.5px;white-space:nowrap;border-radius:10px}
