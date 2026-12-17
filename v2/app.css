@@ -89,3 +89,35 @@
 .fs-town-name{font-size:14px;font-weight:800;color:#14345f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .fs-town-cell{font-size:12px;font-weight:700;color:#1d4f8f;text-align:center;white-space:nowrap}
 .fs-town-out{color:#b02a25}
+
+/* v8-12: تقويم الزيارات في التقارير */
+.fs-cal{display:flex;flex-direction:column;gap:8px;padding:10px;border-radius:14px;background:#fff;border:1px solid #dbe7f7}
+.fs-cal-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.fs-cal-title{font-size:15px;font-weight:800;color:#14345f}
+.fs-cal-nav{width:34px;height:34px;border-radius:10px;border:1px solid rgba(75,147,247,.55);background:#eef5ff;color:#1d4f8f;font-size:18px;font-weight:800;line-height:1;cursor:pointer}
+.fs-cal-wd{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.fs-cal-wd span{font-size:11px;font-weight:700;color:#5b6b7f;text-align:center}
+.fs-cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.fs-cal-pad{display:block;min-height:38px}
+.fs-cal-d{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:38px;padding:2px;border-radius:10px;border:1px solid #e3ebf6;background:#f7fafd;color:#14345f;font:inherit;cursor:pointer}
+.fs-cal-d.has{background:#e3f6e9;border-color:#146b3a55;color:#146b3a;font-weight:800}
+.fs-cal-d.is-sel{background:#4b93f7;border-color:transparent;color:#fff}
+.fs-cal-num{font-size:13px;font-weight:700;line-height:1}
+.fs-cal-badge{font-size:10px;font-weight:800;line-height:1;padding:1px 4px;border-radius:999px;background:#1d4f8f;color:#fff}
+.fs-cal-d.is-sel .fs-cal-badge{background:#fff;color:#1d4f8f}
+.fs-cal-day{display:flex;flex-direction:column;gap:6px;padding-top:6px;border-top:1px solid #e3ebf6}
+.fs-cal-day-h{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:13px;font-weight:800;color:#1d4f8f}
+.fs-cal-day-c{font-size:12px;font-weight:700;color:#5b6b7f}
+.fs-cal-day-list{display:flex;flex-direction:column;gap:5px}
+.fs-cal-day-row{display:grid;grid-template-columns:22px minmax(0,1fr) auto auto;align-items:center;gap:6px;padding:7px 9px;border-radius:10px;background:#f7fafd;border:1px solid #e3ebf6;font:inherit;text-align:right;cursor:pointer}
+.fs-cal-i{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px;border-radius:999px;background:#eef5ff;color:#1d4f8f;font-size:11px;font-weight:800}
+.fs-cal-name{font-size:14px;font-weight:700;color:#14345f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fs-cal-amt{font-size:12px;font-weight:800;color:#146b3a;white-space:nowrap}
+.fs-cal-t{font-size:11px;color:#5b6b7f;white-space:nowrap}
+
+/* v8-12: العنوان جوه سطر الاسم */
+.collect-client-head .fs-addr-inline{display:inline-flex;align-items:center;gap:5px;flex:0 0 auto}
+.fs-addr-k{font-size:12px;font-weight:800;color:#5b6b7f;white-space:nowrap}
+.fs-addr-inline .fs-addr-btn{padding:3px 9px;font-size:12px;border-radius:999px}
+.fs-addr-inline .fs-addr-btn::before{font-size:11px}
+.fs-place-row{margin:1px 0 0}
