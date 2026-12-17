@@ -26,3 +26,25 @@
 .file-group-heading{display:flex;align-items:center;gap:8px}
 .collect-add-headline{display:flex;align-items:center;gap:8px}
 .file-control-label{display:inline-flex;align-items:center}
+
+/* v8-7b: placeholder للحقول + أيقونة وزن أكبر + تقليل المسافات */
+.fs-label-icon{width:22px;height:22px;margin-inline-end:7px}
+.fs-label-icon svg{width:22px;height:22px}
+.collect-search-row .file-field{min-height:40px;height:40px;padding-top:5px;padding-bottom:5px;font-size:15px}
+.file-field::placeholder{color:#1d4f8f9e;font-weight:600;font-size:15px;opacity:1}
+.collect-search-block{gap:8px}
+.collect-add-group{margin-top:-6px}
+.collect-add-head{margin-bottom:2px}
+
+/* v8-7b: شرائح الحالة — ألوان وعدد */
+.collect-filter-row .file-button:has(.fs-chip-inner){flex-direction:row;align-items:stretch;justify-content:center;padding:5px 8px}
+.fs-chip-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-width:0}
+.fs-chip-count{display:block;font-size:16px;font-weight:800;line-height:1.1}
+.collect-filter-row .file-button:has(.fs-tone-live):not([aria-pressed=true]):not([aria-selected=true]){background:#e3f6e9;border-color:#146b3a66;color:#146b3a}
+.collect-filter-row .file-button:has(.fs-tone-broken):not([aria-pressed=true]):not([aria-selected=true]){background:#fff4c2;border-color:#be8c0066;color:#8a6a00}
+.fs-tone-live{color:#146b3a}
+.fs-tone-broken{color:#8a6a00}
+.collect-filter-row .file-button[aria-pressed=true] .fs-tone-live,.collect-filter-row .file-button[aria-pressed=true] .fs-tone-broken{color:#fff}
+
+/* v8-7b: عدد إنزالات محتملة أبيض */
+.fs-chip-count-white{background:#1d4f8f;color:#fff;border-radius:999px;padding:0 8px;min-width:22px;text-align:center}
