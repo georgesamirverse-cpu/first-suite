@@ -72,3 +72,20 @@
 .fs-daily-k{font-size:12px;font-weight:700;color:#1d4f8f;line-height:1.2}
 .fs-daily-v{font-size:16px;font-weight:800;color:#14345f;line-height:1.15;white-space:nowrap}
 .fs-daily-s{font-size:11px;font-weight:600;color:#5b6b7f;line-height:1.2}
+
+/* v8-11: تنبيه "ماحصلناش من مدة" + تقرير البلدان */
+.fs-stale{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border-radius:14px;background:#f4f7fb;border:1px solid #dbe7f7;color:#1d4f8f;text-align:right;font:inherit;cursor:pointer}
+.fs-stale.is-on{background:#fff4c2;border-color:#be8c0066;color:#7a5900}
+.fs-stale-icon{display:inline-flex;flex:0 0 auto;width:22px;height:22px}
+.fs-stale-icon svg{width:22px;height:22px;display:block;fill:currentColor}
+.fs-stale-txt{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1 1 auto}
+.fs-stale-k{font-size:14px;font-weight:800;line-height:1.25}
+.fs-stale-s{font-size:12px;font-weight:600;color:#5b6b7f;line-height:1.2}
+.fs-stale-n{flex:0 0 auto;font-size:20px;font-weight:800;line-height:1}
+.fs-towns{display:flex;flex-direction:column;gap:8px}
+.fs-town-list{display:flex;flex-direction:column;gap:6px}
+.fs-town-row{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.8fr) minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6px;padding:8px 10px;border-radius:12px;background:#fff;border:1px solid #dbe7f7;font:inherit;text-align:right;cursor:pointer}
+.fs-town-total{background:#eef5ff;border-color:#b9d3f2;font-weight:800;cursor:default}
+.fs-town-name{font-size:14px;font-weight:800;color:#14345f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fs-town-cell{font-size:12px;font-weight:700;color:#1d4f8f;text-align:center;white-space:nowrap}
+.fs-town-out{color:#b02a25}
