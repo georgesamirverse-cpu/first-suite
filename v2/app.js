@@ -17,7 +17,7 @@ function Ja({tour:e,clients:t,visits:l,isOwner:a,onSave:i,onBack:o,onPick:s}){
     n("div",{className:"fs-tour-card",children:[
       n("div",{className:"fs-tour-name",children:z(cur)}),
       n("div",{className:"fs-tour-meta",children:[n(Xe,{town:Qe(cur)}),(cur.address||"").trim()?n("a",{className:"fs-addr-btn",href:Wl(cur.location||""),target:"_blank",rel:"noopener",children:[n("span",{className:"fs-addr-ic",children:Bt.pin}),n("span",{children:cur.address.trim()})]}):null,n(kn,{phone:cur.phone,name:z(cur)})]}),
-      n("div",{className:"fs-tour-stats",children:[
+      (function(){var loc=String(cur.location||"").trim();if(!/^-?\d+(\.\d+)?,-?\d+(\.\d+)?$/.test(loc))return null;return n("div",{className:"fs-tour-map",children:[n("iframe",{src:"https://www.google.com/maps?q="+encodeURIComponent(loc)+"&z=15&output=embed",loading:"lazy",title:"خريطة "+z(cur)}),n("a",{className:"fs-tour-maplink",href:"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(loc),target:"_blank",rel:"noopener",children:"افتح في خرائط جوجل"})]})})(),n("div",{className:"fs-tour-stats",children:[
         n("span",{children:[n("span",{className:"fs-tour-k",children:"مستني"}),n("span",{className:"fs-tour-v",children:Gv(days)})]}),
         n("span",{children:[n("span",{className:"fs-tour-k",children:"آخر تحصيل"}),n("span",{className:"fs-tour-v",children:lastS?mt(lastS.slice(0,10),""):"مافيش"})]}),
         n("span",{children:[n("span",{className:"fs-tour-k",children:"إجمالي المحصل"}),n("span",{className:"fs-tour-v",children:C(amt)+" جنيه"})]})
