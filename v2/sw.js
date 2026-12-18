@@ -1,16 +1,16 @@
 /* First Suite — service worker
    النسخة بتتغير مع كل نشر، والملفات نفسها بتتحمّل بعنوان فيه رقم النسخة،
    فمستحيل تفضل نسخة قديمة عالقة في الكاش. */
-const VERSION = 'v8-20';
+const VERSION = 'v8-21';
 const CACHE = 'fs2-shell-' + VERSION;
 
 const ASSETS = [
   './',
   './index.html',
-  './app.js?v=v8-20',
-  './app.css?v=v8-20',
-  './pwa.js?v=v8-20',
-  './update.js?v=v8-20',
+  './app.js?v=v8-21',
+  './app.css?v=v8-21',
+  './pwa.js?v=v8-21',
+  './update.js?v=v8-21',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
