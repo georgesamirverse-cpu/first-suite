@@ -137,18 +137,18 @@
 .fs-lamp-broken{background:#f5c518;box-shadow:0 0 6px 2px rgba(245,197,24,.65)}
 .fs-lamp-out{background:#ef4444;box-shadow:0 0 6px 2px rgba(239,68,68,.6)}
 
-/* v8-26: شيب العنوان بأيقونة SVG وحجم أكبر، وشيل سطر العنوان الطويل */
+/* v8-27: شيب العنوان بأيقونة SVG وحجم أكبر، وشيل سطر العنوان الطويل */
 .fs-addr-btn::before{content:none}
 .fs-addr-inline .fs-addr-btn{padding:5px 11px;font-size:13px;gap:5px}
 .fs-addr-ic{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;flex:0 0 auto}
 .fs-addr-ic svg{width:14px;height:14px;display:block;fill:currentColor}
 
-/* v8-26: شارة «مستني من N يوم» على كارت العميل */
+/* v8-27: شارة «مستني من N يوم» على كارت العميل */
 .fs-wait-chip{display:inline-flex;align-items:center;gap:5px;margin-top:8px;padding:4px 10px;border-radius:999px;background:#eef5ff;border:1px solid #b9d3f2;color:#2f6fd0;font-size:12px;font-weight:700;align-self:flex-start}
 .fs-wait-ic{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex:0 0 auto}
 .fs-wait-ic svg{width:13px;height:13px;display:block;fill:currentColor}
 
-/* v8-26: وضع «ابدأ جولة» */
+/* v8-27: وضع «ابدأ جولة» */
 .fs-tour{position:fixed;inset:0;z-index:80;background:#eef4fb;overflow-y:auto;padding:14px 12px 30px;display:flex;flex-direction:column;gap:10px;-webkit-overflow-scrolling:touch}
 .fs-tour-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .fs-tour-title{font-size:17px;font-weight:800;color:#12325c}
@@ -167,12 +167,12 @@
 .fs-tour-nav{display:flex;gap:8px}
 .fs-tour-nav>*{flex:1}
 
-/* v8-26: خريطة البلد جوه الجولة */
+/* v8-27: خريطة البلد جوه الجولة */
 .fs-tour-map{display:flex;flex-direction:column;gap:6px}
 .fs-tour-map iframe{width:100%;height:170px;border:0;border-radius:12px;background:#e7eef8;display:block}
 .fs-tour-maplink{align-self:flex-start;font-size:12px;font-weight:700;color:#2f6fd0;text-decoration:none;background:#eef5ff;border:1px solid #b9d3f2;border-radius:999px;padding:4px 10px}
 
-/* v8-26: ملخص آخر اليوم */
+/* v8-27: ملخص آخر اليوم */
 .fs-recap-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .fs-recap-cell{background:#fff;border:1px solid #d9e6f6;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:3px}
 .fs-recap-k{font-size:11px;color:#7b8ea8}
@@ -183,16 +183,16 @@
 .fs-recap-towns li,.fs-recap-rows li{display:flex;justify-content:space-between;gap:10px;font-size:13px;color:#12325c;border-bottom:1px solid #f0f5fc;padding-bottom:5px}
 .fs-recap-towns li span:last-child,.fs-recap-rows li span:last-child{color:#5d7391;font-weight:600;white-space:nowrap}
 
-/* v8-26: أزرار الترتيب */
+/* v8-27: أزرار الترتيب */
 .fs-sort-row{display:flex;gap:6px;margin:8px 0;flex-wrap:wrap}
 .fs-sort-chip{border:1px solid #b9d3f2;background:#fff;color:#2f6fd0;border-radius:999px;padding:6px 12px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
 .fs-sort-chip.is-on{background:#2f6fd0;border-color:#2f6fd0;color:#fff}
 
-/* v8-26: مسار البلد + شريط الأوفلاين */
+/* v8-27: مسار البلد + شريط الأوفلاين */
 .fs-tour-route{display:block;text-align:center;font-size:13px;font-weight:800;color:#fff;background:#2f6fd0;border-radius:999px;padding:10px 14px;text-decoration:none}
 .fs-offline-bar{background:#fff4d6;border:1px solid #f0cf85;color:#7a5a12;border-radius:12px;padding:8px 12px;font-size:12px;font-weight:700;margin:0 12px 8px;text-align:center}
 
-/* v8-26: اقتراحات النهاردة (تنبيه ذكي) */
+/* v8-27: اقتراحات النهاردة (تنبيه ذكي) */
 .fs-nudge{background:#fff;border:1px solid #d9e6f6;border-radius:14px;padding:10px 12px;display:flex;flex-direction:column;gap:8px}
 .fs-nudge-h{font-size:13px;font-weight:800;color:#2f6fd0}
 .fs-nudge-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}
