@@ -381,7 +381,7 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-client-name-row .collect-contact-icons{gap:5px}.fs-client-name-row .collect-contact-icon{box-sizing:border-box;width:38px;height:38px;border-radius:10px}.fs-client-name-row .fs-client-map-icon{box-sizing:border-box}
 
 
-/* v8-73: coloured icon tiles on home */
+/* v8-74: coloured icon tiles on home */
 .collect-tint.tile-add .file-button{background:#d2eee3;border-color:#82c8b2}
 .collect-tint.tile-broken .file-button{background:#fff4d6;border-color:#f0cf85}
 .collect-tint.tile-out .file-button{background:#fdecec;border-color:#f3b4b4}
@@ -391,7 +391,7 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .tile-out .collect-stat-icon{color:#c0392b}
 .tile-possible .collect-stat-icon{color:#1f8a4c}
 
-/* v8-73: compact home tiles (8 tiles in two tight rows) */
+/* v8-74: compact home tiles (8 tiles in two tight rows) */
 .home-tiles-wrap{display:flex;flex-direction:column;gap:6px;margin-top:-8px}
 .home-tiles-wrap .collect-status-buttons{margin-top:0}
 .collect-status-buttons.home-tiles .file-button{padding:4px 2px;gap:0;min-height:0;height:100%}
@@ -448,14 +448,14 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 @font-face{font-family:"FS Arabic";src:url("almarai-ar-800.woff2") format("woff2");font-weight:800;font-style:normal;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
 :root{--ds-font-display:"FS Arabic","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--ds-font-text:"FS Arabic","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
 
-/* v8-73: mic button in the search row */
+/* v8-74: mic button in the search row */
 .mic-action .collect-icon-btn{width:56px;height:56px}
 .mic-action .collect-icon-btn svg{width:30px;height:30px}
 .mic-action.is-listening .collect-icon-btn{background:#ffe6e6;border-color:#f0a3a3;color:#c0392b}
 @keyframes micPulse{0%{box-shadow:0 0 0 0 rgba(192,57,43,.28)}70%{box-shadow:0 0 0 9px rgba(192,57,43,0)}100%{box-shadow:0 0 0 0 rgba(192,57,43,0)}}
 .mic-action.is-listening .collect-icon-btn{animation:micPulse 1.1s ease-out infinite}
 
-/* v8-73: voice button inside the client name field */
+/* v8-74: voice button inside the client name field */
 .fs-name-row{position:relative;display:block}
 .fs-name-field{display:block}
 .fs-name-row .file-field{padding-inline-end:52px}
@@ -463,8 +463,19 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-name-mic svg{width:20px;height:20px}
 .fs-name-mic.is-listening{background:#ffe6e6;border-color:#f0a3a3;color:#c0392b;animation:micPulse 1.1s ease-out infinite}
 
-/* v8-73: wide voice box in the new-client form */
+/* v8-74: wide voice box in the new-client form */
 .fs-voice-wide{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;padding:8px 12px;border-radius:14px;border:1px solid rgba(75,147,247,.55);background:var(--collect-tint,#eaf2ff);color:#1d4f8f;font-family:inherit;font-size:15px;font-weight:700;line-height:1.2;cursor:pointer}
 .fs-voice-wide-ic{display:inline-flex;flex:0 0 auto}
 .fs-voice-wide-ic svg{width:24px;height:24px}
 .fs-voice-wide.is-listening{background:#ffe6e6;border-color:#f0a3a3;color:#c0392b}
+
+/* v8-74: camera icon beside the section heading instead of the wide dashed box */
+.collect-form-block{position:relative}
+.fs-card-mini{position:absolute;top:2px;inset-inline-end:0;width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;border-radius:10px;color:#1d4f8f;cursor:pointer}
+.fs-card-mini svg{width:24px;height:24px}
+.fs-card-mini:active{background:#e7f0ff}
+
+/* v8-74: camera icon + word beside the section heading, no divider above the section */
+.collect-form-block{border-top:none;padding-top:0;margin-top:12px}
+.fs-card-mini{top:-10px;width:auto;height:36px;padding:0 8px;gap:7px;font-size:14px;font-weight:700;color:#1d4f8f}
+.fs-card-mini span{line-height:1}
