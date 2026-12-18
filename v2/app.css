@@ -350,3 +350,14 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-client-actions{gap:6px;margin-top:6px;align-items:center}
 .collect-client-actions>.fs-wait-inline{flex:0 0 auto;margin-top:0;font-size:11px;padding:3px 8px;font-weight:600;gap:4px;white-space:nowrap;align-self:center}
 .collect-client-actions button{min-height:34px}
+
+/* v8-67 client card: two-column grid (right: collect + waiting, left: rest) */
+.collect-client{padding:9px 0}
+.collect-client-actions{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px;margin-top:6px;align-items:start}
+.collect-client-actions>*{min-width:0;display:flex}
+.fs-cc-main{flex-direction:column;gap:4px;align-items:stretch}
+.fs-cc-main .file-button{min-height:32px;padding:4px 6px;font-size:13px;width:100%}
+.fs-cc-main .fs-wait-inline{margin-top:0;justify-content:center;font-size:11px;padding:3px 4px;white-space:nowrap;flex:0 0 auto}
+.fs-cc-more{flex-wrap:wrap;gap:6px;align-content:start}
+.fs-cc-more>*{display:flex;flex:1 1 calc(50% - 6px);min-width:0}
+.fs-cc-more .file-button{min-height:32px;padding:4px 6px;font-size:13px;width:100%}
