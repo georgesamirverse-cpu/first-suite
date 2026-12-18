@@ -305,3 +305,24 @@
 .fs-snap-at{font-weight:600;font-variant-numeric:tabular-nums}
 .fs-snap-c{color:var(--ds-ink-3,#5b708b);font-size:12px}
 .fs-snap-dl{margin-inline-start:auto;background:#fff;border:1px solid rgba(20,52,95,.18);border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;color:inherit;cursor:pointer}
+
+/* v8-55 machine fill */
+.fs-fill-list{list-style:none;margin:6px 0 8px;padding:0}
+.fs-fill-row{padding:8px 0;border-top:1px solid rgba(20,52,95,.08)}
+.fs-fill-row:first-child{border-top:0}
+.fs-fill-top{display:flex;align-items:center;gap:8px;font-size:13px}
+.fs-fill-name{font-weight:600}
+.fs-fill-num{margin-inline-start:auto;color:var(--ds-ink-3,#5b708b);font-size:12px;font-variant-numeric:tabular-nums}
+.fs-fill-bar{height:7px;border-radius:999px;background:rgba(20,52,95,.10);margin:6px 0 4px;overflow:hidden}
+.fs-fill-fill{display:block;height:100%;border-radius:999px;background:#4a86d8}
+.fs-fill-fill.is-near{background:#d8894a}
+.fs-fill-bot{display:flex;align-items:center;gap:8px}
+.fs-fill-meta{font-size:12px;color:var(--ds-ink-3,#5b708b)}
+.fs-fill-btn{margin-inline-start:auto;background:#fff;border:1px solid rgba(20,52,95,.18);border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;color:inherit;cursor:pointer}
+.fs-fill-cap{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--ds-ink-3,#5b708b);padding-top:4px}
+.fs-fill-input{width:90px;margin-inline-start:auto;border:1px solid rgba(20,52,95,.18);border-radius:8px;padding:5px 8px;font:inherit;font-size:12px;text-align:center}
+
+/* v8-56 near me */
+.fs-near-row{padding:8px 0;border-top:1px solid rgba(20,52,95,.08)}
+.fs-near-row:first-child{border-top:0}
+.fs-near-top{display:flex;align-items:center;gap:8px;font-size:13px}
