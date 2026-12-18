@@ -318,14 +318,23 @@ function MachineFill({clients:e,visits:t}){
     msg?n("div",{className:"fs-week-note",children:msg}):null
   ]});
 }
+var FS_LAST="";
+function FS_PICK(s,setMsg){
+  if(FS_LAST!==s.at){
+    FS_LAST=s.at;
+    setMsg("متأكد؟ اضغط استرجاع تاني للنسخة "+s.at+". هيستبدل اللي على الموبايل بالنسخة دي، والشيت مش هيتغير.");
+    return;
+  }
+  try{localStorage.setItem("fs.restore.v1",JSON.stringify(s))}catch(e){}
+  FS_LAST="";
+  setMsg("اترجعت النسخة "+s.at+" على الموبايل. (الشيت زي ما هو)");
+}
 function Snapshots({clients:e,visits:t,store:u,log:m}){
   var KEY="fs.snaps.v1";
   var load=function(){try{var a=JSON.parse(localStorage.getItem(KEY)||"[]");return Array.isArray(a)?a:[]}catch(x){return[]}};
   var put=function(a){try{localStorage.setItem(KEY,JSON.stringify(a))}catch(x){}};
   var[list,setList]=k(load());
   var[msg,setMsg]=k("");
-  var[pick,setPick]=k("");
-  var[restored,setRestored]=k(function(){try{return JSON.parse(localStorage.getItem("fs.restore.v1")||"null")}catch(x){return null}});
   var[init,setInit]=k(0);
   var cnt=function(a){return a?a.length:0};
   var grab=function(){
@@ -362,24 +371,10 @@ function Snapshots({clients:e,visits:t,store:u,log:m}){
         n("span",{className:"fs-snap-at",children:s.at}),
         n("span",{className:"fs-snap-c",children:s.c+" عميل · "+s.v+" تحصيل · "+s.s+" صنف"}),
         n("button",{className:"fs-snap-dl",onClick:function(){dl(s)},children:"نزّل"}),
-        n("button",{className:"fs-snap-dl",onClick:function(){setPick(s.at===pick?s.at:"")},children:"استرجاع"})
+        n("button",{className:"fs-snap-dl",onClick:function(){FS_PICK(s,setMsg)},children:"استرجاع"})
       ]});
     })}):n("div",{className:"fs-week-note",children:"مفيش نسخ على الموبايل لسه."}),
     n("div",{className:"fs-plan-actions",children:n(b,{compact:!0,onClick:grab,children:"اعمل نسخة دلوقتي"})}),
-    pick?n("div",{className:"fs-restore-confirm",children:[
-      n("div",{className:"fs-week-note",children:"هيستبدل اللي على الموبايل بالنسخة "+pick+". الشيت مش هيتغير، والنسخ التانية بتفضل زي ما هي."}),
-      n("div",{className:"fs-plan-actions",children:[
-        n(b,{compact:!0,onClick:function(){
-          var snap=(load().filter(function(x){return x.at===pick})[0])||null;
-          if(!snap){setMsg("النسخة مش موجودة.");setPick("");return}
-          try{localStorage.setItem("fs.restore.v1",JSON.stringify(snap))}catch(x){}
-          setRestored(snap); setPick(""); setMsg("اترجعت النسخة "+snap.at+" على الموبايل.");
-        },children:"متأكد، استرجع"}),
-        n(b,{compact:!0,variant:"secondary",onClick:function(){setPick("")},children:"إلغاء"})
-      ]})
-    ]}):null,
-    restored?n("div",{className:"fs-week-note",children:"النسخة المسترجعة على الموبايل: "+restored.at+" ("+restored.c+" عميل)"}):null,
-    restored?n("div",{className:"fs-plan-actions",children:n(b,{compact:!0,variant:"secondary",onClick:function(){try{localStorage.removeItem("fs.restore.v1")}catch(x){} setRestored(null); setMsg("اتلغى الاسترجاع.")},children:"إلغاء النسخة المسترجعة"})}):null,
     msg?n("div",{className:"fs-week-note",children:msg}):null
   ]});
 }
