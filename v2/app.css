@@ -337,3 +337,10 @@
 .fs-restore-confirm{margin-top:8px;padding:8px 10px;border-radius:12px;background:rgba(216,137,74,.10);border:1px solid rgba(216,137,74,.35)}
 .fs-sort-chip.is-on{background:#4a86d8;color:#fff;border-color:#4a86d8}
 button.fs-sort-chip{cursor:pointer;font:inherit}
+
+/* v8-65 client card: collect + waiting chip on one tight row */
+.fs-card-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 6px}
+.fs-card-top .fs-wait-inline{margin-top:0;font-size:11px;padding:3px 8px;font-weight:600;gap:4px}
+.collect-client{padding:9px 0}
+.collect-client-actions{gap:6px;margin-top:6px}
+.collect-client-actions button{min-height:34px}
