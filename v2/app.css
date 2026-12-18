@@ -297,3 +297,11 @@
 .fs-week-body{padding:0 2px 10px}
 .fs-week-chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
 .fs-week-note{font-size:12px;color:var(--ds-ink-3,#5b708b);margin-bottom:2px}
+
+/* v8-53 device snapshots */
+.fs-snap-list{list-style:none;margin:6px 0 8px;padding:0}
+.fs-snap-row{display:flex;align-items:center;gap:8px;padding:7px 0;border-top:1px solid rgba(20,52,95,.08);font-size:13px}
+.fs-snap-row:first-child{border-top:0}
+.fs-snap-at{font-weight:600;font-variant-numeric:tabular-nums}
+.fs-snap-c{color:var(--ds-ink-3,#5b708b);font-size:12px}
+.fs-snap-dl{margin-inline-start:auto;background:#fff;border:1px solid rgba(20,52,95,.18);border-radius:999px;padding:5px 12px;font:inherit;font-size:12px;color:inherit;cursor:pointer}
