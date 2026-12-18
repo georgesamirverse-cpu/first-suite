@@ -326,3 +326,14 @@
 .fs-near-row{padding:8px 0;border-top:1px solid rgba(20,52,95,.08)}
 .fs-near-row:first-child{border-top:0}
 .fs-near-top{display:flex;align-items:center;gap:8px;font-size:13px}
+
+/* v8-60 home order */
+.fs-order-row{display:flex;align-items:center;gap:6px;padding:6px 0;border-top:1px solid rgba(20,52,95,.08);font-size:13px}
+.fs-order-row:first-child{border-top:0}
+.fs-order-name{flex:1}
+.fs-order-btn{background:#fff;border:1px solid rgba(20,52,95,.18);border-radius:8px;padding:2px 9px;font:inherit;font-size:12px;color:inherit;cursor:pointer}
+
+/* v8-61 restore confirm + measure chips */
+.fs-restore-confirm{margin-top:8px;padding:8px 10px;border-radius:12px;background:rgba(216,137,74,.10);border:1px solid rgba(216,137,74,.35)}
+.fs-sort-chip.is-on{background:#4a86d8;color:#fff;border-color:#4a86d8}
+button.fs-sort-chip{cursor:pointer;font:inherit}
