@@ -374,3 +374,8 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-cc-more>*:nth-child(1),.fs-cc-more>*:nth-child(2),.fs-cc-more>*:nth-child(3){grid-column:span 2}
 .fs-cc-more>*:nth-child(4),.fs-cc-more>*:nth-child(5){grid-column:span 3}
 .fs-cc-more .file-button{min-height:34px;padding:4px 6px;font-size:13px;width:100%}
+
+/* Client card: status, name and map icon only */
+.fs-client-name-row{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;min-width:0}.fs-client-name-row .fs-lamp{margin-inline-end:0}.fs-client-name-row .collect-client-name{min-width:0;overflow-wrap:anywhere}.fs-client-map-icon{display:inline-grid;place-items:center;flex:0 0 38px;height:38px;border:1px solid #b9d3f2;border-radius:10px;background:#eef5ff;color:#2f6fd0;text-decoration:none}.fs-client-map-icon svg{width:18px;height:18px;fill:currentColor}
+
+.fs-client-name-row .collect-contact-icons{gap:5px}.fs-client-name-row .collect-contact-icon{box-sizing:border-box;width:38px;height:38px;border-radius:10px}.fs-client-name-row .fs-client-map-icon{box-sizing:border-box}
