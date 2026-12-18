@@ -137,13 +137,32 @@
 .fs-lamp-broken{background:#f5c518;box-shadow:0 0 6px 2px rgba(245,197,24,.65)}
 .fs-lamp-out{background:#ef4444;box-shadow:0 0 6px 2px rgba(239,68,68,.6)}
 
-/* v8-18: شيب العنوان بأيقونة SVG وحجم أكبر، وشيل سطر العنوان الطويل */
+/* v8-19: شيب العنوان بأيقونة SVG وحجم أكبر، وشيل سطر العنوان الطويل */
 .fs-addr-btn::before{content:none}
 .fs-addr-inline .fs-addr-btn{padding:5px 11px;font-size:13px;gap:5px}
 .fs-addr-ic{display:inline-flex;align-items:center;justify-content:center;width:14px;height:14px;flex:0 0 auto}
 .fs-addr-ic svg{width:14px;height:14px;display:block;fill:currentColor}
 
-/* v8-18: شارة «مستني من N يوم» على كارت العميل */
+/* v8-19: شارة «مستني من N يوم» على كارت العميل */
 .fs-wait-chip{display:inline-flex;align-items:center;gap:5px;margin-top:8px;padding:4px 10px;border-radius:999px;background:#eef5ff;border:1px solid #b9d3f2;color:#2f6fd0;font-size:12px;font-weight:700;align-self:flex-start}
 .fs-wait-ic{display:inline-flex;align-items:center;justify-content:center;width:13px;height:13px;flex:0 0 auto}
 .fs-wait-ic svg{width:13px;height:13px;display:block;fill:currentColor}
+
+/* v8-19: وضع «ابدأ جولة» */
+.fs-tour{position:fixed;inset:0;z-index:80;background:#eef4fb;overflow-y:auto;padding:14px 12px 30px;display:flex;flex-direction:column;gap:10px;-webkit-overflow-scrolling:touch}
+.fs-tour-head{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.fs-tour-title{font-size:17px;font-weight:800;color:#12325c}
+.fs-tour-close{border:1px solid #b9d3f2;background:#fff;color:#2f6fd0;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;font-weight:700}
+.fs-tour-hint{margin:0;font-size:13px;color:#5d7391;line-height:1.6}
+.fs-tour-towns{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.fs-tour-town{width:100%;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:14px;border:1px solid #cfe0f5;background:#fff;color:#12325c;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.fs-tour-count{font-size:12px;font-weight:600;color:#2f6fd0;background:#eef5ff;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.fs-tour-card{background:#fff;border:1px solid #d9e6f6;border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:8px}
+.fs-tour-name{font-size:18px;font-weight:800;color:#12325c}
+.fs-tour-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fs-tour-stats{display:flex;gap:10px;justify-content:space-between;border-top:1px solid #eaf1fa;padding-top:8px}
+.fs-tour-stats>span{display:flex;flex-direction:column;gap:2px;align-items:flex-start}
+.fs-tour-k{font-size:11px;color:#7b8ea8}
+.fs-tour-v{font-size:15px;font-weight:700;color:#12325c}
+.fs-tour-nav{display:flex;gap:8px}
+.fs-tour-nav>*{flex:1}
