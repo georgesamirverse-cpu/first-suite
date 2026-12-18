@@ -121,3 +121,18 @@
 .fs-addr-inline .fs-addr-btn{padding:3px 9px;font-size:12px;border-radius:999px}
 .fs-addr-inline .fs-addr-btn::before{font-size:11px}
 .fs-place-row{margin:1px 0 0}
+
+/* v8-13: تقويم — اتجاه وشبكة */
+.fs-cal-grid,.fs-cal-wd{direction:rtl}
+.fs-cal-pad{display:block;min-height:38px;visibility:hidden}
+
+/* v8-14: مسحوب بدل سلة المحذوفات */
+.fs-tint-red .file-button{background:#fdeceb;border-color:#d9534f73;color:#b02a25}
+.fs-tint-red .file-button:hover{background:#fbdcd9}
+.fs-tint-red .collect-stat-count{color:#b02a25}
+
+/* v8-15: لمبة حالة قبل الاسم */
+.fs-lamp{display:inline-block;width:11px;height:11px;border-radius:50%;flex:0 0 auto;margin-inline-end:6px;vertical-align:middle}
+.fs-lamp-live{background:#22c55e;box-shadow:0 0 6px 2px rgba(34,197,94,.6)}
+.fs-lamp-broken{background:#f5c518;box-shadow:0 0 6px 2px rgba(245,197,24,.65)}
+.fs-lamp-out{background:#ef4444;box-shadow:0 0 6px 2px rgba(239,68,68,.6)}
