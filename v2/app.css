@@ -483,3 +483,6 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 /* v8-75: bigger camera + «صور» beside the section heading */
 .fs-card-mini{height:44px;padding:0 10px;gap:9px;font-size:17px}
 .fs-card-mini svg{width:30px;height:30px}
+
+/* v8-76: search shows every matching client, with a match count */
+.collect-search-count{margin:10px 2px 0;font-size:14px;font-weight:700;color:#1d4f8f}
