@@ -344,3 +344,9 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-client{padding:9px 0}
 .collect-client-actions{gap:6px;margin-top:6px}
 .collect-client-actions button{min-height:34px}
+
+/* v8-66 client card: collect + waiting chip on one tight row */
+.collect-client{padding:9px 0}
+.collect-client-actions{gap:6px;margin-top:6px;align-items:center}
+.collect-client-actions>.fs-wait-inline{flex:0 0 auto;margin-top:0;font-size:11px;padding:3px 8px;font-weight:600;gap:4px;white-space:nowrap;align-self:center}
+.collect-client-actions button{min-height:34px}
