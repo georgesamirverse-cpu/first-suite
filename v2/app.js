@@ -19,7 +19,7 @@ function Snapshots({clients:e,visits:t,store:u,log:m}){
   var[list,setList]=k(load());
   var[msg,setMsg]=k("");
   var[init,setInit]=k(0);
-  var cnt=function(a){return a&&a.length>1?a.length-1:0};
+  var cnt=function(a){return a?a.length:0};
   var grab=function(){
     var body={clients:e||[],visits:t||[],store:u||[],log:m||[]};
     var d=new Date();
