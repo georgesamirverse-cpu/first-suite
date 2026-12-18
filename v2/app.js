@@ -39,7 +39,7 @@ function MonthWeeks({clients:e,onStart:o}){
     return n("div",{className:"fs-week",key:"w"+i,children:[
       n("button",{className:"fs-week-h",onClick:function(){setOp(op===i?-1:i)},children:[
         n("span",{className:"fs-week-n",children:"الأسبوع "+(i+1)}),
-        n("span",{className:"fs-week-d",children:fmt(w.from)+" – "+fmt(w.to)}),
+        n("span",{className:"fs-week-d",children:"من "+fmt(w.from)+" لـ "+fmt(w.to)}),
         n("span",{className:"fs-week-c",children:w.count+" عميل"})
       ]}),
       op===i?n("div",{className:"fs-week-body",children:[
