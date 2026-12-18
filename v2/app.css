@@ -361,3 +361,16 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-cc-more{flex-wrap:wrap;gap:6px;align-content:start}
 .fs-cc-more>*{display:flex;flex:1 1 calc(50% - 6px);min-width:0}
 .fs-cc-more .file-button{min-height:32px;padding:4px 6px;font-size:13px;width:100%}
+
+/* v8-68 client card action grid (final shape) */
+.collect-client{padding:9px 0}
+.collect-client-actions{display:grid;grid-template-columns:100px minmax(0,1fr);gap:6px;margin-top:6px;align-items:start}
+.collect-client-actions>*{min-width:0;display:flex}
+.fs-cc-main{flex-direction:column;gap:6px;align-items:stretch}
+.fs-cc-main .file-button{min-height:34px;padding:4px 6px;font-size:13px;width:100%}
+.fs-cc-waitbox{display:flex;align-items:center;justify-content:center;min-height:34px;padding:4px 6px;border-radius:12px;border:1px solid rgba(75,147,247,.55);background:var(--collect-tint,#eef5ff);color:#1d4f8f;font-size:12px;font-weight:700;white-space:nowrap}
+.fs-cc-more{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;align-content:start}
+.fs-cc-more>*{display:flex;min-width:0}
+.fs-cc-more>*:nth-child(1),.fs-cc-more>*:nth-child(2),.fs-cc-more>*:nth-child(3){grid-column:span 2}
+.fs-cc-more>*:nth-child(4),.fs-cc-more>*:nth-child(5){grid-column:span 3}
+.fs-cc-more .file-button{min-height:34px;padding:4px 6px;font-size:13px;width:100%}
