@@ -1,22 +1,25 @@
 /* First Suite — service worker
    النسخة بتتغير مع كل نشر، والملفات نفسها بتتحمّل بعنوان فيه رقم النسخة،
    فمستحيل تفضل نسخة قديمة عالقة في الكاش. */
-const VERSION = 'v8-69';
+const VERSION = 'v8-70';
 const CACHE = 'fs2-shell-' + VERSION;
 
 const ASSETS = [
   './',
   './index.html',
-  './app.js?v=v8-69',
-  './app.css?v=v8-69',
-  './pwa.js?v=v8-69',
-  './update.js?v=v8-69',
+  './app.js?v=v8-70',
+  './app.css?v=v8-70',
+  './pwa.js?v=v8-70',
+  './update.js?v=v8-70',
   './manifest.json',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-192.png',
   './icon-maskable-512.png',
   './apple-touch-icon-180.png',
+  './almarai-ar-400.woff2',
+  './almarai-ar-700.woff2',
+  './almarai-ar-800.woff2',
 ];
 
 self.addEventListener('install', (event) => {
