@@ -552,3 +552,6 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 
 .collect-pending-main .fs-client-name-row{flex-wrap:wrap;overflow:visible}
 .collect-pending-main .collect-client-name{white-space:normal;overflow:visible;text-overflow:clip}
+
+.fs-geo-ask{display:flex;align-items:center;gap:8px;justify-content:space-between;background:#fff6e5;border:1px solid #f2d9a6;border-radius:14px;padding:8px 10px;margin:0 0 10px}
+.fs-geo-txt{flex:1 1 auto;font-size:12.5px;font-weight:700;color:#7a5b12;line-height:1.5}
