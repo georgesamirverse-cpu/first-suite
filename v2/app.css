@@ -630,3 +630,5 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-tab.is-active .collect-tab-icon svg{stroke:#fff}
 .collect-tab-row .collect-tab:nth-child(2) .collect-tab-icon{background:rgba(70,105,200,.12);color:#3f5fc0}
 .collect-tab-row .collect-tab:nth-child(3) .collect-tab-icon{background:rgba(90,120,210,.12);color:#4a6fd0}
+.collect-picker-top>a.file-button{background:#e2edfc;border:1.5px solid #8cb9ec}
+.collect-picker-top>a.file-button svg{width:21px;height:21px;fill:#2565c8;stroke:none}
