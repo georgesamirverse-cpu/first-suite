@@ -578,3 +578,12 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-row>a{flex:0 0 auto;font-size:13.5px;padding:6px 10px}
 .collect-picker{gap:6px;margin:6px 0 4px}
 .collect-picker-main .fs-card-line{margin:2px 0 0}
+.collect-picker-actions{display:flex;gap:6px;width:100%;margin-top:6px;align-items:stretch}
+.collect-picker-actions>a,.collect-picker-actions>button{flex:1 1 0;min-width:0;font-size:12.5px;font-weight:700;padding:6px 2px;text-align:center;white-space:nowrap;display:flex;align-items:center;justify-content:center;border-radius:10px;min-height:32px}
+.collect-picker-main .collect-status-pop{margin-top:4px}
+.collect-picker-main .collect-status-confirm{margin-top:4px}
+.collect-picker-actions>a,.collect-picker-actions>button{font-size:11.5px;padding:6px 1px;min-height:32px;letter-spacing:0}
+.collect-picker-actions{gap:5px}
+.collect-picker-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;margin-top:6px}
+.collect-picker-actions>a,.collect-picker-actions>button{min-width:0;font-size:12.5px;font-weight:700;padding:6px 2px;min-height:32px;text-align:center;white-space:nowrap;display:flex;align-items:center;justify-content:center;border-radius:10px}
+.fs-run-total{font-weight:800;color:#12325c}
