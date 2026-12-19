@@ -609,3 +609,6 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-main>.fs-card-line{order:2}
 .collect-picker-actions{order:3}
 .collect-status-pop,.collect-status-confirm{order:4}
+.fs-brand-logo{width:40px;height:40px;object-fit:contain;display:block;margin:0 auto 4px}
+.fs-tab-logo{width:24px;height:24px;object-fit:contain;display:block}
+.collect-tab.is-active .fs-tab-logo{filter:brightness(0) invert(1)}
