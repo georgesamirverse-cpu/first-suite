@@ -572,3 +572,9 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-card-amt.is-none{font-size:15.5px}
 .fs-card-days{font-size:14.5px}
 .fs-card-town{font-size:12px;padding:2px 8px}
+.collect-picker-row{flex-wrap:nowrap;align-items:center;gap:8px}
+.collect-picker-main{flex:1 1 0;min-width:0}
+.collect-picker-main>.file-button{font-size:17px;font-weight:800;padding:7px 13px;align-self:flex-start;max-width:100%}
+.collect-picker-row>a{flex:0 0 auto;font-size:13.5px;padding:6px 10px}
+.collect-picker{gap:6px;margin:6px 0 4px}
+.collect-picker-main .fs-card-line{margin:2px 0 0}
