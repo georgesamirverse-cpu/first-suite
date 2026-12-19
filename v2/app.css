@@ -618,3 +618,15 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-top>a.file-button{flex:0 0 auto;width:40px;height:40px;min-width:40px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:#eaf2fd;border:1.5px solid #9dc2ee;border-radius:12px;color:#2b6ecd;box-shadow:none}
 .collect-picker-top>a.file-button svg{width:20px;height:20px;fill:currentColor;stroke:none}
 .collect-picker-top>a.file-button:hover{background:#dfeafc}
+/* colorful two-tone tile icons */
+.collect-stat-icon{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border-radius:12px;background:rgba(43,110,205,.10);color:#2b6ecd;margin:0 auto 6px}
+.collect-stat-icon svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9}
+.tile-broken .collect-stat-icon{background:rgba(224,142,20,.14);color:#c8810d}
+.tile-possible .collect-stat-icon{background:rgba(46,158,99,.14);color:#2b955d}
+.tile-add .collect-stat-icon{background:rgba(43,110,205,.12);color:#2b6ecd}
+.collect-tab-icon{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:11px;background:rgba(43,110,205,.10);color:#2b6ecd;margin:0 auto 4px}
+.collect-tab-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.9}
+.collect-tab.is-active .collect-tab-icon{background:rgba(255,255,255,.22);color:#fff}
+.collect-tab.is-active .collect-tab-icon svg{stroke:#fff}
+.collect-tab-row .collect-tab:nth-child(2) .collect-tab-icon{background:rgba(70,105,200,.12);color:#3f5fc0}
+.collect-tab-row .collect-tab:nth-child(3) .collect-tab-icon{background:rgba(90,120,210,.12);color:#4a6fd0}
