@@ -615,3 +615,6 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-top>a.collect-loc-btn{flex:0 0 auto;width:38px;height:38px;min-width:38px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:#eaf2fd;border:1.5px solid #9dc2ee;border-radius:12px;color:#2b6ecd}
 .collect-loc-ico{display:inline-flex;align-items:center;justify-content:center;width:20px;height:20px}
 .collect-loc-ico svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.collect-picker-top>a.file-button{flex:0 0 auto;width:40px;height:40px;min-width:40px;padding:0;display:inline-flex;align-items:center;justify-content:center;background:#eaf2fd;border:1.5px solid #9dc2ee;border-radius:12px;color:#2b6ecd;box-shadow:none}
+.collect-picker-top>a.file-button svg{width:20px;height:20px;fill:currentColor;stroke:none}
+.collect-picker-top>a.file-button:hover{background:#dfeafc}
