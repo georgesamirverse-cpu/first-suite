@@ -587,3 +587,14 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-actions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;width:100%;margin-top:6px}
 .collect-picker-actions>a,.collect-picker-actions>button{min-width:0;font-size:12.5px;font-weight:700;padding:6px 2px;min-height:32px;text-align:center;white-space:nowrap;display:flex;align-items:center;justify-content:center;border-radius:10px}
 .fs-run-total{font-weight:800;color:#12325c}
+.collect-picker-top>.file-button,.collect-picker-main>.file-button,.collect-picker-main>.file-button[data-variant=secondary]{color:#0b1520!important}
+.collect-client-name{color:#0b1520!important}
+.collect-picker-row+.collect-picker-row{border-top:1px solid #cfe0f2!important;padding-top:10px;margin-top:2px}
+.collect-clients>li+li{border-top:1px solid #e2ebf6;padding-top:10px}
+
+.collect-picker-top>.file-button{font-size:15.5px;font-weight:800;padding:7px 13px;line-height:1.3}.collect-picker-top>.file-button{font-size:17px;font-weight:800;padding:7px 13px;align-self:flex-start;max-width:100%}
+.collect-picker-top{display:flex;align-items:center;gap:8px;min-width:0}
+.collect-picker-top>.file-button{flex:1 1 auto;min-width:0;justify-content:flex-start;text-align:right;border-color:transparent;background:transparent;padding-left:0}
+.collect-picker-top>a.file-button{flex:0 0 auto;border-color:var(--ds-hairline);background:#fff;padding:6px 12px;font-size:15px;font-weight:700;color:#0b1520!important}
+.collect-picker-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.collect-picker-actions>.file-button{width:100%;font-size:15px;font-weight:700;padding:7px 4px;min-height:36px}
