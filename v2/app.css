@@ -598,3 +598,14 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-top>a.file-button{flex:0 0 auto;border-color:var(--ds-hairline);background:#fff;padding:6px 12px;font-size:15px;font-weight:700;color:#0b1520!important}
 .collect-picker-actions{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
 .collect-picker-actions>.file-button{width:100%;font-size:15px;font-weight:700;padding:7px 4px;min-height:36px}
+.collect-maps-row{display:flex;gap:8px;flex-wrap:wrap;margin-top:6px}
+.collect-maps-row>a.file-button{font-size:15px;font-weight:700;padding:7px 12px}
+.collect-paste-row{display:flex;gap:8px;align-items:center;margin-top:6px}
+.collect-paste-input{flex:1 1 auto;min-width:0;font:inherit;font-size:14px;padding:8px 10px;border:1px solid var(--ds-hairline);border-radius:var(--ds-radius);background:#fff;color:var(--ds-ink)}
+.collect-paste-row>.file-button{flex:0 0 auto;font-size:15px;font-weight:700;padding:7px 12px}
+.fs-geo-ask>a.file-button{font-size:15px;font-weight:700;padding:6px 12px}
+.collect-picker-main{display:flex;flex-direction:column;gap:6px}
+.collect-picker-top{order:1}
+.collect-picker-main>.fs-card-line{order:2}
+.collect-picker-actions{order:3}
+.collect-status-pop,.collect-status-confirm{order:4}
