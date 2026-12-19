@@ -1,6 +1,6 @@
 /* First Suite — تثبيت التطبيق على الشاشة الرئيسية + تحديث الخدمة */
 (function () {
-  var V = 'v8-87';
+  var V = 'v8-88';
   var DISMISS_KEY = 'fs.pwa.dismiss.v1';
   var DISMISS_DAYS = 30;
   var standalone = false;
