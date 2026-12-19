@@ -621,4 +621,6 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-picker-top>a.file-button{background:#e2edfc;border:1.5px solid #8cb9ec}
 .collect-picker-top>a.file-button svg{width:21px;height:21px;fill:#2565c8;stroke:none}
 .collect-tab-icon img{width:22px;height:22px;display:block;object-fit:contain}
-.collect-stat-icon img{width:30px;height:22px;display:block;object-fit:fill}
+.collect-stat-icon img{width:22px;height:22px;display:block;object-fit:contain}
+.collect-stat-icon img.fs-tile-wide{width:30px;height:22px;object-fit:fill}
+
