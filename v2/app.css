@@ -543,3 +543,9 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-client-actions>.fs-cc-more{flex:1 1 100%;width:100%;min-width:0}
 
 .collect-client-actions{grid-template-columns:minmax(0,1fr)}
+
+.fs-client-name-row{display:flex;flex-wrap:nowrap;align-items:center;gap:6px;min-width:0;overflow:hidden}
+.fs-client-name-row .collect-client-name{min-width:0;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fs-card-town{flex:0 0 auto;max-width:40%;font-size:11px;font-weight:700;color:#4a6a92;background:#e6f0fe;border:1px solid #c9ddf8;border-radius:999px;padding:1px 7px;line-height:1.5;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+.fs-tour-title{white-space:nowrap}
