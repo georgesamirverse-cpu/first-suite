@@ -422,7 +422,8 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-client-search .search-chip-label{flex:0 0 auto}
 
 /* search box matches camera/studio boxes */
-.search-box-action{flex:0 0 auto}
+.search-box-action{flex:0 0 auto;cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.search-box-action:active .collect-icon-btn,.search-box-action:focus-visible .collect-icon-btn{background:#dce9fb}
 .search-icon-box{cursor:default}
 .search-icon{display:inline-flex;width:22px;height:22px}
 .search-icon svg{width:22px;height:22px;display:block;fill:currentColor}
@@ -486,3 +487,43 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 
 /* v8-76: search shows every matching client, with a match count */
 .collect-search-count{margin:10px 2px 0;font-size:14px;font-weight:700;color:#1d4f8f}
+
+/* v8-77: client name under every map point, red, readable at every zoom */
+.leaflet-tooltip.fs-map-label{background:transparent;border:0;box-shadow:none;padding:0;color:#d32f2f;font-family:var(--ds-font-text,"Segoe UI",system-ui,Arial,sans-serif);font-weight:800;font-size:11px;line-height:1.15;text-shadow:0 0 2px #fff,0 0 2px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
+.leaflet-tooltip.fs-map-label:before{display:none}
+
+/* v8-77: back button on every page except the home screen */
+.fs-backbar{display:flex;justify-content:flex-end;margin:8px 0 0;padding:0 2px}
+.fs-back-btn{display:inline-flex;align-items:center;gap:7px;min-height:40px;padding:0 15px;border-radius:12px;border:1px solid #b9d3f2;background:#e8f1ff;color:#1d4f8f;font:inherit;font-size:15px;font-weight:800;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.fs-back-btn:active{background:#d6e6fb}
+.fs-back-btn .fs-back-ic{display:inline-flex;align-items:center}
+.fs-back-btn svg{width:20px;height:20px}
+.fs-tour-head .fs-back-btn{min-height:36px;font-size:14px;padding:0 13px}
+
+/* v8-78: one-time note about the automatic location capture on save */
+.fs-geo-tip{margin:10px 0 0;padding:9px 11px;border-radius:11px;background:#eef6ff;border:1px solid #cfe3fb;color:#1d4f8f;font-size:13px;font-weight:600;line-height:1.45;text-align:center}
+.fs-backbar.is-bottom{margin:20px 0 6px}
+
+/* v8-78: four equal tiles on the home search row (البحث، البحث بالصوت، كاميرا، الاستوديو) */
+.collect-client-search{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;align-items:start;margin-top:-8px}
+.collect-client-search>.collect-photo-action,
+.collect-client-search>.collect-camera-inline{width:100%;min-width:0;margin:0;flex:initial}
+.collect-client-search>.collect-photo-action{display:flex;flex-direction:column;align-items:center;gap:6px}
+.collect-client-search>.collect-camera-inline{grid-column:span 2;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}
+.collect-camera-inline>.collect-photo-action{display:flex;flex-direction:column;align-items:center;gap:6px;width:100%;min-width:0;margin:0}
+.collect-client-search .collect-icon-btn,
+.collect-client-search .mic-action .collect-icon-btn,
+.collect-client-search .search-icon-box{width:100%;height:56px;min-width:0;border-radius:14px;display:inline-flex;align-items:center;justify-content:center;padding:0}
+.collect-client-search .collect-icon-btn svg,
+.collect-client-search .mic-action .collect-icon-btn svg{width:28px;height:28px;margin:0 auto}
+.collect-client-search .collect-photo-label{font-size:13px;line-height:1.2;font-weight:700;white-space:nowrap;text-align:center;color:#14345f;width:100%}
+
+/* v8-78: top back button lives in the header row, far left, title stays centred */
+.file-header.has-back{display:grid;grid-template-columns:38px minmax(0,1fr) 38px;align-items:center;gap:8px}
+.file-header.has-back .file-header-gap{grid-column:1}
+.file-header.has-back .file-header-main{grid-column:2;min-width:0;text-align:center}
+.file-header.has-back .file-header-back{grid-column:3;justify-self:end;display:flex;align-items:center}
+.fs-back-btn.is-header{width:38px;min-width:38px;height:38px;min-height:38px;padding:0;border-radius:12px;justify-content:center}
+.fs-back-btn.is-header svg{width:20px;height:20px}
+.file-header.has-back .file-title{font-size:27px;line-height:1.15}
+.file-header.has-back .file-fact{font-size:13px;line-height:1.3}
