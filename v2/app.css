@@ -711,3 +711,12 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-exp-amt{font-size:12.5px;font-weight:800;color:#b3261e;white-space:nowrap}
 .fs-exp-del{border:1px solid #f3c4c1;background:#fdecec;color:#b3261e;border-radius:999px;padding:4px 10px;font:inherit;font-size:11.5px;font-weight:800;cursor:pointer;white-space:nowrap}
 .fs-exp-del.is-confirm{background:#f9d5d3;border-color:#e8a9a4}
+
+/* v8-145: expenses button beside محصلناش من مدة, list under them (home page) */
+.fs-stale-row{display:flex;gap:8px;align-items:stretch}
+.fs-stale-row .fs-stale{flex:1 1 auto;min-width:0}
+.fs-stale-exp{flex:0 0 86px;display:flex}
+.fs-stale-exp .collect-tint{width:100%}
+.fs-stale-exp .collect-tint button{width:100%!important;height:100%!important;min-height:86px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px!important}
+.fs-stale-exp .collect-stat-icon img,.fs-stale-exp .collect-stat-icon svg{width:32px!important;height:28px!important}
+.fs-stale-exp .collect-stat-label{font-size:12px;line-height:1.15;text-align:center}
