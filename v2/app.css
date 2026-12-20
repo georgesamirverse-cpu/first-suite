@@ -634,3 +634,26 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .search-icon{width:46px!important;height:34px!important}
 .search-icon img{width:46px!important;height:34px!important;object-fit:contain!important}
 .fs-plan-actions .file-button img.fs-btn-icon{width:30px!important;height:30px!important;object-fit:contain!important;vertical-align:-7px!important}
+
+/* v8-140: reports page tidy */
+.collect-nav.is-compact .nav-head{margin-bottom:4px}
+.collect-nav.is-compact .collect-tab-row{gap:5px;overflow-x:auto;padding-bottom:2px}
+.collect-nav.is-compact .collect-tab{flex:0 0 auto;height:auto}
+.collect-nav.is-compact .collect-tab .file-button{min-height:0;flex-direction:row;gap:5px;padding:5px 10px;font-size:12.5px;border-radius:999px;line-height:1.2}
+.collect-nav.is-compact .collect-tab-icon{display:none}
+.fs-monthstrip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:6px 0 10px}
+.fs-monthstrip .fs-recap-cell{padding:6px 4px;border-radius:10px;gap:1px;align-items:center;text-align:center}
+.fs-monthstrip .fs-recap-k{font-size:10.5px;line-height:1.2}
+.fs-monthstrip .fs-recap-v{font-size:12.5px;font-weight:800;line-height:1.25}
+.fs-towncmp-more{background:none;border:0;padding:6px 2px;font:inherit;font-size:13px;font-weight:700;color:#2f6fd0;text-align:right;cursor:pointer}
+.collect-pending-list .collect-pending-row{padding:7px 10px}
+.collect-pending-list .collect-pending-main{flex-direction:row;align-items:center;gap:6px;min-width:0;flex-wrap:nowrap;overflow:hidden}
+.collect-pending-list .collect-pending-meta{font-size:12px;color:#5b6b7f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:0 1 auto;min-width:0}
+.collect-pending-list .fs-client-name-row{flex-wrap:nowrap;overflow:hidden;min-width:0;flex:0 1 auto}
+.collect-pending-list .collect-client-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.collect-pending-list .collect-contact-icon,.collect-pending-list .fs-client-map-icon{display:none}
+.collect-pending-list .collect-pending-row .file-button{padding:4px 10px;min-height:0;font-size:13px}
+.fs-rep-quick{gap:5px}
+.fs-rep-quick .file-button{padding:5px 4px;min-height:0;font-size:11.5px;border-radius:12px;gap:2px}
+.fs-rep-quick .collect-stat-icon img,.fs-rep-quick .collect-stat-icon svg{width:26px!important;height:22px!important}
+.fs-rep-quick .collect-stat-label{font-size:11px;line-height:1.15}
