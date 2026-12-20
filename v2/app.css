@@ -657,3 +657,7 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-rep-quick .file-button{padding:5px 4px;min-height:0;font-size:11.5px;border-radius:12px;gap:2px}
 .fs-rep-quick .collect-stat-icon img,.fs-rep-quick .collect-stat-icon svg{width:26px!important;height:22px!important}
 .fs-rep-quick .collect-stat-label{font-size:11px;line-height:1.15}
+
+/* v8-141: selected-day report inside the reports calendar */
+.fs-cal-day-sum{font-size:12px;font-weight:800;color:#146b3a;text-align:left;padding-top:2px}
+.fs-cal-empty{padding:12px;border-radius:12px;background:#f4f8fd;border:1px dashed #c9dbf2;color:#5b6b7f;font-size:13px;font-weight:700;text-align:center;line-height:1.5}
