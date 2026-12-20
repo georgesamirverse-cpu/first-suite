@@ -626,3 +626,11 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-stat-icon img{width:36px;height:30px;display:block;object-fit:fill}
 .collect-stat-icon img.fs-tile-wide{width:44px;height:30px;object-fit:fill}
 
+
+/* v8-139: bigger, wider home icons */
+.collect-tab-icon img{width:50px!important;height:37px!important;object-fit:contain!important}
+.collect-tint .collect-stat-icon img{width:50px!important;height:37px!important;object-fit:contain!important}
+.collect-icon-btn img{width:46px!important;height:34px!important;object-fit:contain!important}
+.search-icon{width:46px!important;height:34px!important}
+.search-icon img{width:46px!important;height:34px!important;object-fit:contain!important}
+.fs-plan-actions .file-button img.fs-btn-icon{width:30px!important;height:30px!important;object-fit:contain!important;vertical-align:-7px!important}
