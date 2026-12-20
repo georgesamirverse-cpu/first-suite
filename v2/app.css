@@ -730,3 +730,7 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-stale-txt{flex:0 1 auto;min-width:0}
 .fs-stale-n{margin-inline-start:8px}
 .fs-near-note{font-size:11.5px!important;line-height:1.3!important;color:#6b7d92!important;margin-top:2px}
+/* v8-149: قريب مني — the promise line on its own, stronger */
+.fs-near-note{display:flex!important;flex-direction:column;gap:3px;margin-top:2px}
+.fs-near-note-a{font-size:11.5px!important;line-height:1.3!important;color:#6b7d92!important;font-weight:600}
+.fs-near-note-b{font-size:13px!important;line-height:1.3!important;color:#1d4f8f!important;font-weight:800}
