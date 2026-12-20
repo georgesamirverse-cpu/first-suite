@@ -251,7 +251,7 @@ function GeoAsk(){
   var check=function(){try{if(!navigator.permissions||!navigator.permissions.query){return}navigator.permissions.query({name:"geolocation"}).then(function(p){setSt(p.state);try{p.onchange=function(){setSt(p.state)}}catch(e){}}).catch(function(){})}catch(e){}};
   H(function(){check();if(navigator.geolocation){try{navigator.geolocation.getCurrentPosition(function(){setSt("granted")},function(){check()},{enableHighAccuracy:!1,timeout:9000,maximumAge:300000})}catch(e){}}},[]);
   if(st!=="denied")return null;
-  return n("div",{className:"fs-geo-ask",children:[n("span",{className:"fs-geo-txt",children:"إذن الموقع مقفول. اسمح للموقع عشان «قريب مني» يعرف مكانك."+(msg?" "+msg:"")}),n(b,{compact:!0,variant:"secondary",onClick:function(){if(!navigator.geolocation){setMsg("المتصفح مش بيدعم الموقع.");return}navigator.geolocation.getCurrentPosition(function(){setSt("granted");setMsg("")},function(err){if(err&&err.code===1){setMsg("لسه مقفول: من كروم افتح ⋮ ← الإعدادات ← إعدادات المواقع ← الموقع، وخلي التطبيق مسموح، وبعدها اقفل التطبيق وافتحه.")}else{setMsg("معرفتش أجيب مكانك دلوقتي، جرّب تاني.")}},{enableHighAccuracy:!0,timeout:12000,maximumAge:0})},children:"اسمح للموقع"}),n("a",{className:"file-button is-compact","data-variant":"secondary",href:"https://maps.google.com/",target:"_blank",rel:"noopener",children:"افتح خرائط جوجل"})]});
+  return n("div",{className:"fs-geo-ask",children:[n("span",{className:"fs-geo-txt",children:"إذن الموقع مقفول. اسمح للموقع عشان «قريب مني» يعرف مكانك."+(msg?" "+msg:"")}),n(b,{compact:!0,variant:"secondary",onClick:function(){if(!navigator.geolocation){setMsg("المتصفح مش بيدعم الموقع.");return}navigator.geolocation.getCurrentPosition(function(){setSt("granted");setMsg("")},function(err){if(err&&err.code===1){setMsg("لسه مقفول: من كروم افتح ⋮ ← الإعدادات ← إعدادات المواقع ← الموقع، وخلي التطبيق مسموح، وبعدها اقفل التطبيق وافتحه.")}else{setMsg("معرفتش أجيب مكانك دلوقتي، جرّب تاني.")}},{enableHighAccuracy:!0,timeout:12000,maximumAge:0})},children:"اسمح للموقع"})]});
 }
 function NearMe({clients:e,onCollect:o}){
   var[st,setSt]=k({busy:!1,msg:"",done:!1});
@@ -286,7 +286,7 @@ function NearMe({clients:e,onCollect:o}){
   };
   return n("div",{className:"fs-plan",children:[
     n("div",{className:"fs-plan-h",children:"قريب مني"}),
-    n("div",{className:"fs-week-note fs-near-note",children:[n("span",{className:"fs-near-note-a",children:"بيدور على عملاء مكانهم متسجل في 1000 متر من مكانك."}),n("span",{className:"fs-near-note-b",children:"بيسألك الأول قبل أي تحصيل."})]}),
+    n("div",{className:"fs-week-note fs-near-note",children:[n("span",{className:"fs-near-note-a",children:"بيدور على عملاء مكانهم متسجل في 1000 متر من مكانك."}),n("div",{className:"fs-near-note-row",children:[n("span",{className:"fs-near-note-b",children:"بيسألك الأول قبل أي تحصيل."}),n("span",{className:"fs-near-note-logo",children:FSI.near})]})]}),
     rows.length?n("ul",{className:"fs-fill-list",children:rows.map(function(r){
       return n("li",{className:"fs-near-row",key:r.c.id,children:[
         n("div",{className:"fs-near-top",children:[
@@ -299,7 +299,7 @@ function NearMe({clients:e,onCollect:o}){
         ]})
       ]});
     })}):null,
-    n("div",{className:"fs-plan-actions",children:n(b,{compact:!0,onClick:go,children:[FSI.near,st.busy?"بحدد…":"شوف أقرب مكن"]})}),
+    n("div",{className:"fs-plan-actions",children:n(b,{compact:!0,onClick:go,children:st.busy?"بحدد…":"شوف أقرب مكن"})}),
     st.msg?n("div",{className:"fs-week-note",children:st.msg}):null
   ]});
 }
