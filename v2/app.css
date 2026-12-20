@@ -670,3 +670,22 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .collect-store-detail-k{color:#5b6b7f;font-weight:700}
 .collect-store-detail-v{color:#14345f;font-weight:800;text-align:left;overflow-wrap:anywhere}
 .collect-store-detail-v.is-low{color:#b3261e}
+
+/* v8-143: سجل المكن card opens the list of customers with no install date */
+.fs-plan-h.is-tap{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;border:0;background:transparent;font:inherit;cursor:pointer;text-align:right;padding:0}
+.fs-plan-more{font-size:11.5px;font-weight:800;color:#1d4f8f;background:#eef5ff;border:1px solid rgba(75,147,247,.45);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.fs-machine-list{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:5px;max-height:320px;overflow:auto}
+.fs-machine-row{display:grid;grid-template-columns:minmax(0,1fr) auto auto;align-items:center;gap:8px;width:100%;padding:8px 10px;border-radius:10px;background:#f7fafd;border:1px solid #e3ebf6;font:inherit;text-align:right;cursor:pointer}
+.fs-machine-name{font-size:13.5px;font-weight:700;color:#14345f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fs-machine-town{font-size:11.5px;font-weight:700;color:#5b6b7f;white-space:nowrap}
+.fs-machine-status{font-size:11px;font-weight:800;color:#146b3a;background:#e3f6e9;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.fs-machine-item{display:flex;flex-direction:column;gap:4px;padding:6px;border-radius:10px;background:#f7fafd;border:1px solid #e3ebf6}
+.fs-machine-item .fs-machine-row{background:transparent;border:0;padding:2px 2px 0}
+.fs-machine-date{width:100%;border-radius:8px;border:1px solid #dbe7f7;background:#fff;padding:5px 8px;font:inherit;font-size:12.5px;color:#14345f}
+.fs-machine-msg{font-size:12px;font-weight:800;color:#146b3a;background:#e3f6e9;border-radius:10px;padding:7px 10px;margin-bottom:6px}
+/* v8-143: reports quick row is a single square المصاريف button */
+.fs-rep-quick-sq{display:flex!important;justify-content:flex-start;align-items:center}
+.fs-rep-quick-sq .collect-tint{width:96px}
+.fs-rep-quick-sq .collect-tint button{width:96px!important;height:96px!important;min-height:96px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:8px!important}
+.fs-rep-quick-sq .collect-stat-icon img,.fs-rep-quick-sq .collect-stat-icon svg{width:34px!important;height:30px!important}
+.fs-rep-quick-sq .collect-stat-label{font-size:12px;line-height:1.15;text-align:center}
