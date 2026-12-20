@@ -661,3 +661,12 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 /* v8-141: selected-day report inside the reports calendar */
 .fs-cal-day-sum{font-size:12px;font-weight:800;color:#146b3a;text-align:left;padding-top:2px}
 .fs-cal-empty{padding:12px;border-radius:12px;background:#f4f8fd;border:1px dashed #c9dbf2;color:#5b6b7f;font-size:13px;font-weight:700;text-align:center;line-height:1.5}
+
+/* v8-142: store machine row opens its details */
+.collect-store-head.is-tap{cursor:pointer;align-items:center;gap:6px}
+.collect-store-open{margin-inline-start:auto;font-size:11px;font-weight:800;color:#1d4f8f;background:#eef5ff;border:1px solid rgba(75,147,247,.45);border-radius:999px;padding:3px 9px;white-space:nowrap}
+.collect-store-details{display:flex;flex-direction:column;gap:6px;margin-top:8px;padding:10px;border-radius:12px;background:#f4f8fd;border:1px solid #dbe7f7}
+.collect-store-detail{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:12.5px}
+.collect-store-detail-k{color:#5b6b7f;font-weight:700}
+.collect-store-detail-v{color:#14345f;font-weight:800;text-align:left;overflow-wrap:anywhere}
+.collect-store-detail-v.is-low{color:#b3261e}
