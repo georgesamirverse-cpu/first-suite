@@ -286,7 +286,7 @@ function NearMe({clients:e,onCollect:o}){
   };
   return n("div",{className:"fs-plan",children:[
     n("div",{className:"fs-plan-h",children:"قريب مني"}),
-    n("div",{className:"fs-week-note fs-near-note",children:"بيدور على عملاء مكانهم متسجل في 1000 متر من مكانك. بيسألك الأول قبل أي تحصيل."}),
+    n("div",{className:"fs-week-note fs-near-note",children:[n("span",{className:"fs-near-note-a",children:"بيدور على عملاء مكانهم متسجل في 1000 متر من مكانك."}),n("span",{className:"fs-near-note-b",children:"بيسألك الأول قبل أي تحصيل."})]}),
     rows.length?n("ul",{className:"fs-fill-list",children:rows.map(function(r){
       return n("li",{className:"fs-near-row",key:r.c.id,children:[
         n("div",{className:"fs-near-top",children:[
