@@ -734,3 +734,8 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-near-note{display:flex!important;flex-direction:column;gap:3px;margin-top:2px}
 .fs-near-note-a{font-size:11.5px!important;line-height:1.3!important;color:#6b7d92!important;font-weight:600}
 .fs-near-note-b{font-size:13px!important;line-height:1.3!important;color:#1d4f8f!important;font-weight:800}
+/* v8-150: geo text smaller, maps link gone; near logo on the last text line */
+.fs-geo-txt{font-size:11.5px!important;line-height:1.35!important;color:#6b7d92!important;font-weight:600!important}
+.fs-near-note-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fs-near-note-logo{display:inline-flex;align-items:center;flex:0 0 auto}
+.fs-near-note-logo img{width:30px!important;height:30px!important;object-fit:contain;display:block;margin:0!important;vertical-align:middle}
