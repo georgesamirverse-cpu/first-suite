@@ -739,3 +739,8 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-near-note-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
 .fs-near-note-logo{display:inline-flex;align-items:center;flex:0 0 auto}
 .fs-near-note-logo img{width:30px!important;height:30px!important;object-fit:contain;display:block;margin:0!important;vertical-align:middle}
+/* v8-153: date field reads left-to-right with a clear Arabic label */
+.fs-machine-date-wrap{display:flex;align-items:center;gap:8px;margin-top:4px}
+.fs-machine-date-lbl{font-size:11px;font-weight:700;color:#5b6b7f;white-space:nowrap}
+.fs-machine-date{direction:ltr!important;text-align:left;flex:1 1 auto;unicode-bidi:plaintext}
+.fs-machine-date::-webkit-datetime-edit{direction:ltr;unicode-bidi:plaintext;text-align:left}
