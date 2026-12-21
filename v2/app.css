@@ -792,3 +792,10 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-map-card{height:84vh;max-height:84vh}
 .fs-map-card .fs-ss-body{flex:1 1 auto;min-height:0}
 .fs-map-card .fs-bigmap{flex:1 1 auto;height:auto;min-height:420px}
+/* typed date fields: يوم/شهر/سنة */
+.fs-date-text{direction:rtl;text-align:right;font-family:inherit;font-size:14px;padding:8px 10px;border-radius:10px;border:1px solid rgba(75,147,247,.55);background:var(--collect-tint,#eef5ff);color:#123a63;min-width:0;letter-spacing:.5px}
+.fs-date-text::placeholder{color:#1d4f8f99;letter-spacing:0}
+.fs-date-text:focus{outline:2px solid #4b93f780;outline-offset:1px}
+.fs-maint-row .fs-date-text{flex:1 1 auto}
+/* client details inside a window */
+.fs-ss-body .collect-client-page,.fs-ss-body>.fs-client{min-height:0}
