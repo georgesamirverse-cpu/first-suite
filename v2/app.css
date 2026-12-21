@@ -814,3 +814,18 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-row-status-pop .fs-sort-chip.fs-row-out{color:#8b1b1b;border-color:#e9b7b7;background:#fff6f6}
 .fs-row-status-pop .fs-sort-chip.fs-row-out.is-on{background:#8b1b1b;border-color:#8b1b1b;color:#fff}
 .fs-row-status-confirm{flex:0 0 100%;display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#fff3f1;border:1px solid #f2c9c2;border-radius:12px;padding:8px 10px;font-size:12.5px;font-weight:700;color:#8a3a2e}
+
+/* v8-159: home three-tile row, near-me window, map cache */
+.fs-stale-row.fs-three .fs-stale-exp,.fs-stale-row.fs-three .fs-stale-cr,.fs-stale-row.fs-three .fs-stale-near{flex:1 1 0;min-width:0}
+.fs-stale-near{display:flex}
+.fs-stale-near .collect-tint{width:100%}
+.fs-stale-near .collect-tint button{width:100%!important;height:100%!important;min-height:86px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px 4px!important}
+.fs-stale-near .collect-stat-icon img,.fs-stale-near .collect-stat-icon svg{width:30px!important;height:30px!important;object-fit:contain;display:block}
+.fs-stale-near .collect-stat-label{font-size:11.5px;line-height:1.15;text-align:center}
+.fs-stale-row2{margin-top:8px}
+.fs-stale-row2 .fs-stale{width:100%}
+.fs-ss-body .fs-plan{display:flex!important}
+.fs-fill-bot{flex-wrap:wrap;gap:6px}
+.fs-fill-btn.fs-fill-loc{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+
+.fs-ss-body .fs-plan-h{display:none}
