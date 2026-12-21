@@ -988,12 +988,7 @@ function ReloadBar(){
   var go=function(){
     if(st==="busy")return;
     setSt("busy");setMsg("");
-    Promise.resolve(pn()).then(function(){
-      var s2=Sl();
-      setSt("");
-      if(s2&&s2.state==="error"){setMsg("فشل التحميل: "+String(s2.message||"مش قادر يوصل للسيرفر"))}
-      else{setMsg("تم تحميل البيانات من السيرفر");setTimeout(function(){setMsg("")},4000)}
-    }).catch(function(e){setSt("");setMsg("فشل التحميل: "+String(e&&e.message?e.message:e))});
+    setTimeout(function(){try{window.location.reload()}catch(e){}},250);
   };
   return n("div",{className:"fs-reload",children:[
     n("button",{type:"button",className:"fs-reload-btn",onClick:go,children:st==="busy"?"بيحمّل…":"تحميل البيانات من السيرفر"}),
