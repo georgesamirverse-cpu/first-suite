@@ -841,7 +841,7 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-stale-cr .collect-stat-icon svg{width:38px!important;height:38px!important}
 
 /* v8-161: manual data reload bar */
-.fs-reload{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:0 0 8px}
-.fs-reload-btn{flex:1 1 auto;border:1px solid #b9d3f2;background:#eaf3ff;color:#1d4f8f;border-radius:12px;font:inherit;font-size:13px;font-weight:800;padding:9px 12px;cursor:pointer}
+.fs-reload{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:12px 0}
+.fs-reload-btn{flex:0 1 auto;min-width:220px;max-width:280px;border:1px solid #b9d3f2;background:#eaf3ff;color:#1d4f8f;border-radius:12px;font:inherit;font-size:13px;font-weight:800;padding:9px 12px;cursor:pointer}
 .fs-reload-btn:active{background:#dbe9fb}
 .fs-reload-msg{flex:1 1 100%;font-size:12px;font-weight:700;color:#2f5c93}
