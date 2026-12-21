@@ -744,3 +744,51 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-machine-date-lbl{font-size:11px;font-weight:700;color:#5b6b7f;white-space:nowrap}
 .fs-machine-date{direction:ltr!important;text-align:left;flex:1 1 auto;unicode-bidi:plaintext}
 .fs-machine-date::-webkit-datetime-edit{direction:ltr;unicode-bidi:plaintext;text-align:left}
+
+/* preview: تقرير التحصيل page */
+.fs-cr-open{margin-top:8px}
+.fs-cr-open .collect-tint button,.fs-cr-open button{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px}
+.fs-cr-open .collect-stat-icon img,.fs-cr-open .collect-stat-icon svg{width:24px;height:24px}
+.fs-cr-sort{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 4px}
+.fs-cr-list{list-style:none;margin:6px 0 0;padding:0;display:flex;flex-direction:column;gap:6px}
+.fs-cr-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 11px;border-radius:12px;background:#f7fafd;border:1px solid #e3ebf6}
+.fs-cr-main{display:flex;flex-direction:column;gap:3px;min-width:0}
+.fs-cr-name{font-size:13.5px;font-weight:800;color:#14345f;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fs-cr-meta{font-size:11.5px;font-weight:600;color:#5b6b7f;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.fs-cr-amt{font-size:13px;font-weight:800;color:#146b3a;white-space:nowrap}
+.fs-cr-sum{font-size:12.5px;font-weight:800;color:#1d4f8f;background:#eef5ff;border:1px solid rgba(75,147,247,.4);border-radius:999px;padding:4px 12px}
+/* preview: keep the four sort chips on one row at phone width */
+.fs-cr-sort{display:flex;flex-wrap:nowrap!important;gap:6px;align-items:stretch}
+.fs-cr-sort .fs-sort-chip{flex:0 1 auto;font-size:12px!important;padding:7px 9px!important;white-space:nowrap}
+
+/* preview: تقرير التحصيل as a square tile beside المصاريف */
+.fs-stale-cr{flex:0 0 76px;display:flex}
+.fs-stale-cr .collect-tint{width:100%}
+.fs-stale-cr .collect-tint button{width:100%!important;height:100%!important;min-height:86px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:6px 4px!important}
+.fs-stale-cr .collect-stat-icon svg{width:30px!important;height:30px!important;display:block}
+.fs-stale-cr .collect-stat-label{font-size:11.5px;line-height:1.15;text-align:center}
+.fs-stale-exp{flex:0 0 76px}
+
+/* preview: keep the محصلناش card readable now that two squares share the row */
+.fs-stale-row .fs-stale{padding:8px 10px;gap:8px}
+.fs-stale-row .fs-stale-k{font-size:13px;line-height:1.2}
+.fs-stale-row .fs-stale-s{font-size:11px;line-height:1.25}
+.fs-stale-row .fs-stale-n{font-size:17px;margin-inline-start:4px}
+.fs-stale-row .fs-stale-icon{width:18px;height:18px}
+.fs-stale-row .fs-stale-icon svg{width:18px;height:18px}
+.fs-stale-exp .collect-stat-icon img{width:30px!important;height:26px!important}
+.fs-stale-cr .collect-stat-icon svg{width:28px!important;height:28px!important}
+
+/* preview: عطلان / لسه هينزل popups, same shell as مصروف */
+.fs-ss-card{max-height:82vh;display:flex;flex-direction:column}
+.fs-ss-list{list-style:none;margin:0;padding:0 0 4px;display:flex;flex-direction:column;gap:6px;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.fs-ss-list .fs-nudge-item{width:100%}
+.fs-ss-empty{padding:14px 6px;text-align:center;font-size:13px;color:#5b6b7f}
+/* preview: popup bodies (ملخص يومي / إضافة عميل) */
+.fs-ss-body{overflow-y:auto;-webkit-overflow-scrolling:touch;display:flex;flex-direction:column;gap:10px;padding:2px 2px 6px;min-height:0}
+.fs-ss-body .fs-recap-grid{gap:8px}
+.fs-ss-body .collect-form-block{padding:0;border:0;background:transparent}
+/* preview: خريطة العملاء in a window */
+.fs-map-card{height:84vh;max-height:84vh}
+.fs-map-card .fs-ss-body{flex:1 1 auto;min-height:0}
+.fs-map-card .fs-bigmap{flex:1 1 auto;height:auto;min-height:420px}
