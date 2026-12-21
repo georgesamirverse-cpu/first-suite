@@ -829,3 +829,13 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 .fs-fill-btn.fs-fill-loc{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 
 .fs-ss-body .fs-plan-h{display:none}
+
+/* v8-160: bigger icons in the three-tile row */
+.fs-stale-exp .collect-stat-icon img{width:46px!important;height:34px!important;object-fit:contain!important}
+.fs-stale-exp .collect-stat-icon svg{width:40px!important;height:34px!important}
+.fs-stale-cr .collect-stat-icon img{width:40px!important;height:34px!important;object-fit:contain!important}
+.fs-stale-cr .collect-stat-icon svg{width:36px!important;height:36px!important}
+.fs-stale-near .collect-stat-icon img{width:46px!important;height:34px!important;object-fit:contain!important}
+.fs-stale-near .collect-stat-icon svg{width:40px!important;height:34px!important}
+.fs-stale-row.fs-three .fs-stale-exp .collect-tint button,.fs-stale-row.fs-three .fs-stale-cr .collect-tint button,.fs-stale-row.fs-three .fs-stale-near .collect-tint button{min-height:78px;gap:4px}
+.fs-stale-cr .collect-stat-icon svg{width:38px!important;height:38px!important}
