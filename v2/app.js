@@ -695,8 +695,8 @@ function StatusSheet({open:e,title:t,clients:o,onOpen:a,onBack:l,emptyText:s,sub
       var na=fsArKey(z(a)),nb=fsArKey(z(b));
       return na<nb?-1:na>nb?1:0;
     });
-    items=[];var lastT=null,cnt=0;
-    rows.forEach(function(c){var tn=_townOf(c);if(tn!==lastT){items.push({head:!0,town:tn,count:1});lastT=tn;}else{items[items.length-1].count++;}items.push({c:c});});
+    items=[];var lastT=null,head=null;
+    rows.forEach(function(c){var tn=_townOf(c);if(tn!==lastT){head={head:!0,town:tn,count:0};items.push(head);lastT=tn;}head.count++;items.push({c:c});});
   }
   return n("div",{className:"fs-modal-bg",onClick:function(ev){if(ev.target===ev.currentTarget)l()},children:
     n("div",{className:"fs-modal-card fs-ss-card",role:"dialog","aria-label":t,children:[
