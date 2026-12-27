@@ -863,3 +863,6 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
   .nav-head .nav-contact{gap:4px}
   .nav-today{font-size:11px}
 }
+
+/* v8-171: location button on the انزالات rows */
+.fs-row-loc-btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
