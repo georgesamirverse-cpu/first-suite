@@ -856,3 +856,10 @@ button.fs-sort-chip{cursor:pointer;font:inherit}
 
 /* v8-169: lift the sections row closer under the counts line on the home page */
 .file-card > .collect-nav{margin-top:-11px}
+
+/* v8-170: keep the sections row on one line on narrow phones */
+@media (max-width:380px){
+  .nav-head{gap:6px}
+  .nav-head .nav-contact{gap:4px}
+  .nav-today{font-size:11px}
+}
